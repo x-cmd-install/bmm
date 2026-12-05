@@ -44,6 +44,17 @@
     - faukah@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: bmm
+  visiblename: bmm
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: Get to your bookmarks in a flash
+  maintainers:
+    - faukah@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: bmm
   visiblename: bmm
