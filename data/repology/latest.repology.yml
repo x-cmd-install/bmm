@@ -66,3 +66,27 @@
     - faukah@github
   licenses:
     - MIT
+- repo: vaur
+  srcname: bmm
+  binname: bmm
+  visiblename: bmm
+  version: "1.0"
+  origversion: 1.0-0
+  status: newest
+  summary: Simple Bookmark Manager
+  maintainers:
+    - renat1sakenov@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: bmm-bin
+  binname: bmm-bin
+  visiblename: bmm-bin
+  version: 0.3.1
+  origversion: 0.3.1-1
+  status: outdated
+  summary: Get to your bookmarks in a flash
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
