@@ -48,12 +48,12 @@ Total: **10,139** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 8 | 0 | 0 | 1 | 8 |
-| 90d | 2026-10-01 | 0 | 8 | 0 | 0 | 1 | 8 |
-| last180d | 2026-07-03 | 0 | 22 | 1 | 1 | 3 | 25 |
-| 360d | 2026-01-04 | 1 | 50 | 1 | 2 | 5 | 58 |
-| last720d | 2025-01-09 | 4 | 127 | 2 | 6 | 10 | 160 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 8 | 0 | 0 | 1 | 8 |
+| 90d | 2026-10-02 | 0 | 8 | 0 | 0 | 1 | 8 |
+| last180d | 2026-07-04 | 0 | 22 | 1 | 1 | 3 | 25 |
+| 360d | 2026-01-05 | 1 | 50 | 1 | 2 | 5 | 58 |
+| last720d | 2025-01-10 | 4 | 127 | 2 | 6 | 10 | 160 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for bmm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:55:15Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:56:39Z._
